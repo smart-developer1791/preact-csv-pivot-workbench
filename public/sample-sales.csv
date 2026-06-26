@@ -1,0 +1,9 @@
+region,channel,revenue,orders,margin
+North,Direct,18420,312,0.42
+North,Partner,12880,214,0.36
+South,Direct,9440,166,0.31
+South,Partner,6210,98,0.28
+West,Direct,15420,284,0.39
+West,Marketplace,8820,153,0.24
+East,Direct,17200,301,0.44
+East,Marketplace,7420,121,0.22
